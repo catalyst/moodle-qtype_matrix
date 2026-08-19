@@ -99,7 +99,7 @@ class qtype_matrix_question extends question_graded_automatically_with_countback
      * @param boolean|null $multiple
      * @return string
      */
-    public function key($row, $col, bool $multiple = null): string {
+    public function key($row, $col, ?bool $multiple = null): string {
         $rowid = is_object($row) ? $row->id : $row;
         $colid = is_object($col) ? $col->id : $col;
         $multiple = (is_null($multiple)) ? $this->multiple : $multiple;
